@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Venta de huevos de gallina feliz con despacho a domicilio en Santiago de Chile">
+        <meta name="author" content="Alvaro Castillo">
+        <meta name="theme-color" content="#faf6ee">
+        <meta property="og:title" content="Huevos Tillo | Huevos de gallina feliz en Santiago de Chile">
+        <meta property="og:description" content="Recolección diaria en libre pastoreo y despacho a domicilio en Santiago. Envío gratis sobre $25.000 CLP.">
+        <meta property="og:type" content="website">
+        <title>Huevos Tillo | Santiago de Chile</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+        <link rel="stylesheet" href="src/css/style.css">
+    </head>
+    <body>
+        <div class="announcement-bar">
+            Despacho a domicilio en Santiago de Chile. Envío gratis en compras sobre $25.000 CLP.
+        </div>
+
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a href="#" class="brand" aria-label="Huevos Tillo inicio">
+                    <svg class="brand__logo" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+                        <rect width="40" height="40" rx="10" fill="#fdf0e1" stroke="#e4d9c8"/>
+                        <ellipse cx="20" cy="21" rx="10" ry="13" fill="#c96a16"/>
+                        <ellipse cx="17" cy="17" rx="3" ry="4.5" fill="#fdf0e1" opacity="0.45"/>
+                    </svg>
+                    <span class="brand__text">
+                        <span class="brand__name">Huevos Tillo</span>
+                        <span class="brand__location">Santiago de Chile</span>
+                    </span>
+                </a>
+
+                <nav class="main-nav" aria-label="Navegación principal">
+                    <a href="#catalogo" class="main-nav__link">Catálogo</a>
+                    <a href="#despacho" class="main-nav__link">Despacho Santiago</a>
+                    <a href="#nosotros" class="main-nav__link">Cómo trabajamos</a>
+                    <a href="#preguntas" class="main-nav__link">Preguntas frecuentes</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button type="button" id="open-cart-btn" class="cart-trigger" aria-label="Abrir carro de compras">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="9" cy="20" r="1.5"/>
+                            <circle cx="17" cy="20" r="1.5"/>
+                            <path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6"/>
+                        </svg>
+                        <span class="cart-trigger__label">Carro</span>
+                        <span id="header-cart-subtotal">$0</span>
+                        <span id="header-cart-count" class="cart-trigger__count">0</span>
+                    </button>
+
+                    <button type="button" id="open-nav-btn" class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 7h16M4 12h16M4 17h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <aside id="mobile-nav" class="mobile-nav" aria-label="Menú móvil" aria-hidden="true">
+            <div class="mobile-nav__header">
+                <span class="mobile-nav__title">Menú</span>
+                <button type="button" id="close-nav-btn" class="btn btn--ghost" aria-label="Cerrar menú">Cerrar</button>
+            </div>
+            <nav class="mobile-nav__links" aria-label="Navegación móvil">
+                <a href="#catalogo" class="mobile-nav__link">Catálogo</a>
+                <a href="#despacho" class="mobile-nav__link">Despacho Santiago</a>
+                <a href="#nosotros" class="mobile-nav__link">Cómo trabajamos</a>
+                <a href="#preguntas" class="mobile-nav__link">Preguntas frecuentes</a>
+            </nav>
+        </aside>
+
+        <main>
+            <section class="hero">
+                <div class="container hero__grid">
+                    <div>
+                        <span class="hero__eyebrow">Granjas asociadas en Pirque e Isla de Maipo</span>
+                        <h1 class="hero__title">Huevos frescos de gallina feliz, directo a tu cocina en Santiago</h1>
+                        <p class="hero__description">
+                            Recolección diaria en libre pastoreo, clasificados por calibre y entregados en cajas
+                            protegidas en las principales comunas de la Región Metropolitana.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="#catalogo" class="btn btn--primary">Ver catálogo</a>
+                            <a href="#despacho" class="btn btn--secondary">Calcular despacho</a>
+                        </div>
+                        <div class="hero__highlights">
+                            <div>
+                                <span class="hero__highlight-label">Recolección diaria</span>
+                                <span class="hero__highlight-sub">Del nido a tu hogar en 24h</span>
+                            </div>
+                            <div>
+                                <span class="hero__highlight-label">Libre de jaula</span>
+                                <span class="hero__highlight-sub">Gallinas con acceso a pradera</span>
+                            </div>
+                            <div>
+                                <span class="hero__highlight-label">Precios en CLP</span>
+                                <span class="hero__highlight-sub">IVA incluido, sin recargos ocultos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="hero__visual" aria-label="Variedades de huevos disponibles">
+                        <svg viewBox="0 0 320 200" width="320" height="200" aria-hidden="true">
+                            <rect x="20" y="112" width="280" height="62" rx="14" fill="#dccbb3" stroke="#bba588" stroke-width="2"/>
+                            <ellipse cx="86" cy="96" rx="34" ry="44" fill="#d49a6a" stroke="rgba(36,28,21,0.2)" stroke-width="2"/>
+                            <ellipse cx="160" cy="86" rx="36" ry="48" fill="#f7f3eb" stroke="rgba(36,28,21,0.2)" stroke-width="2"/>
+                            <ellipse cx="234" cy="96" rx="34" ry="44" fill="#a8c5c8" stroke="rgba(36,28,21,0.2)" stroke-width="2"/>
+                            <path d="M30 120 Q160 144 290 120 L290 162 Q160 180 30 162 Z" fill="#cbb69a"/>
+                        </svg>
+                    </aside>
+                </div>
+            </section>
+
+            <section id="catalogo" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-heading__eyebrow">Catálogo semanal</span>
+                        <h2 class="section-heading__title">Elige tu formato y variedad</h2>
+                        <p class="section-heading__subtitle">
+                            Todos los precios están expresados en pesos chilenos (CLP) con IVA incluido.
+                        </p>
+                    </div>
+
+                    <div class="catalog-toolbar">
+                        <div id="category-filters" class="catalog-filters" role="group" aria-label="Filtrar por categoría"></div>
+                        <div class="catalog-controls">
+                            <label for="catalog-search" class="sr-only">Buscar productos</label>
+                            <input id="catalog-search" type="search" class="input" placeholder="Buscar formato o tipo...">
+
+                            <label for="catalog-sort" class="sr-only">Ordenar productos</label>
+                            <select id="catalog-sort" class="select">
+                                <option value="featured">Ordenar: Destacados</option>
+                                <option value="price-asc">Precio: menor a mayor</option>
+                                <option value="price-desc">Precio: mayor a menor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="product-grid" class="product-grid"></div>
+                </div>
+            </section>
+
+            <section id="despacho" class="section section--alt">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-heading__eyebrow">Cobertura Región Metropolitana</span>
+                        <h2 class="section-heading__title">Calcula el despacho en Santiago</h2>
+                        <p class="section-heading__subtitle">
+                            Selecciona tu comuna para conocer la tarifa de reparto y la ventana horaria estimada.
+                        </p>
+                    </div>
+
+                    <div class="dispatch-grid">
+                        <div class="panel">
+                            <h3 class="panel__title">Selector de comuna</h3>
+                            <div class="form-field">
+                                <label for="comuna-select">Comuna de destino</label>
+                                <select id="comuna-select" class="select"></select>
+                            </div>
+                            <div id="dispatch-result" class="dispatch-result" aria-live="polite"></div>
+                        </div>
+
+                        <div class="panel">
+                            <h3 class="panel__title">Condiciones de entrega</h3>
+                            <div class="dispatch-result">
+                                <div><strong>Despacho gratuito:</strong> Compras iguales o superiores a $25.000 CLP.</div>
+                                <div><strong>Cuidado del producto:</strong> Transporte en bandejas amortiguadas y cajas selladas.</div>
+                                <div><strong>Cambios por rotura:</strong> Reposición sin costo si alguna unidad llega dañada.</div>
+                                <div><strong>Medios de pago aceptados:</strong> Webpay Plus, transferencia bancaria y efectivo contra entrega.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="nosotros" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-heading__eyebrow">Trazabilidad local</span>
+                        <h2 class="section-heading__title">Del campo a Santiago sin intermediarios</h2>
+                    </div>
+
+                    <div class="steps-grid">
+                        <article class="step-card">
+                            <span class="step-card__number">PASO 01</span>
+                            <h3 class="step-card__title">Recolección en granjas</h3>
+                            <p class="step-card__text">
+                                Trabajamos con planteles pequeños de gallina libre en Pirque, Isla de Maipo y Melipilla.
+                            </p>
+                        </article>
+                        <article class="step-card">
+                            <span class="step-card__number">PASO 02</span>
+                            <h3 class="step-card__title">Selección por calibre</h3>
+                            <p class="step-card__text">
+                                Revisamos limpieza, integridad de cáscara y peso por unidad antes de armar cada bandeja.
+                            </p>
+                        </article>
+                        <article class="step-card">
+                            <span class="step-card__number">PASO 03</span>
+                            <h3 class="step-card__title">Ruta urbana programada</h3>
+                            <p class="step-card__text">
+                                Consolidamos rutas por comuna en Santiago para entregar huevos con máxima frescura.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="preguntas" class="section section--alt">
+                <div class="container">
+                    <div class="section-heading">
+                        <span class="section-heading__eyebrow">Ayuda</span>
+                        <h2 class="section-heading__title">Preguntas frecuentes</h2>
+                    </div>
+
+                    <div class="faq-list">
+                        <details class="faq-item" open>
+                            <summary class="faq-item__question">¿Cuál es el pedido mínimo para despacho en Santiago?</summary>
+                            <p class="faq-item__answer">
+                                Puedes pedir desde una caja de 12 unidades. El valor del despacho varía según tu comuna y es gratis desde $25.000 CLP.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-item__question">¿Cómo conservo los huevos al recibirlos?</summary>
+                            <p class="faq-item__answer">
+                                Mantenerlos en un lugar fresco y seco o en el refrigerador entre 4 C y 8 C evita condensación y prolonga su frescura.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-item__question">¿Con cuánta anticipación debo realizar mi pedido?</summary>
+                            <p class="faq-item__answer">
+                                Los pedidos ingresados hasta las 18:00 hrs se programan para la siguiente ventana de reparto disponible en tu comuna.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <h2 class="footer__title">Huevos Tillo</h2>
+                        <p class="footer__text">Venta directa de huevos de gallina feliz en Santiago de Chile.</p>
+                        <p class="footer__text">Centro de distribución: Av. Vicuña Mackenna 1420, Ñuñoa, Santiago.</p>
+                    </div>
+                    <div>
+                        <h2 class="footer__title">Horarios de atención</h2>
+                        <p class="footer__text">Lunes a Viernes: 08:30 - 18:30 hrs</p>
+                        <p class="footer__text">Sábado: 09:00 - 14:00 hrs</p>
+                    </div>
+                    <div>
+                        <h2 class="footer__title">Contacto</h2>
+                        <p class="footer__text">contacto@huevostillo.cl</p>
+                        <p class="footer__text">+56 9 8412 3090</p>
+                    </div>
+                </div>
+                <div class="footer__bottom">
+                    <span>Huevos Tillo - Venta directa en Santiago de Chile</span>
+                    <span>Precios en pesos chilenos (CLP)</span>
+                </div>
+            </div>
+        </footer>
+
+        <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+        <aside id="cart-drawer" class="cart-drawer" aria-label="Carro de compras" aria-hidden="true">
+            <div class="cart-drawer__header">
+                <h2 class="cart-drawer__title">Tu carro</h2>
+                <button type="button" id="close-cart-btn" class="btn btn--ghost" aria-label="Cerrar carro">Cerrar</button>
+            </div>
+
+            <div class="cart-drawer__shipping-bar">
+                <span id="shipping-progress-text">Despacho gratis sobre $25.000.</span>
+                <div class="progress-track">
+                    <div id="shipping-progress-fill" class="progress-track__fill"></div>
+                </div>
+            </div>
+
+            <div id="cart-items" class="cart-drawer__body"></div>
+
+            <div class="cart-drawer__footer">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="cart-subtotal">$0</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Despacho (<span id="cart-comuna-label">Providencia</span>)</span>
+                    <strong id="cart-shipping">$0</strong>
+                </div>
+                <div class="summary-row summary-row--total">
+                    <span>Total CLP</span>
+                    <span id="cart-total">$0</span>
+                </div>
+                <button type="button" id="open-checkout-btn" class="btn btn--primary btn--full">Finalizar pedido</button>
+                <button type="button" id="clear-cart-btn" class="btn btn--secondary btn--full">Vaciar carro</button>
+            </div>
+        </aside>
+
+        <div id="checkout-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title" aria-hidden="true">
+            <div class="modal__dialog">
+                <div class="modal__header">
+                    <h2 id="checkout-modal-title">Finalizar compra</h2>
+                    <button type="button" id="close-checkout-btn" class="btn btn--ghost" aria-label="Cerrar ventana">Cerrar</button>
+                </div>
+
+                <div id="checkout-feedback"></div>
+
+                <form id="checkout-form" class="form-grid">
+                    <div class="form-field">
+                        <label for="checkout-name">Nombre completo</label>
+                        <input id="checkout-name" name="customerName" type="text" class="input" required placeholder="Camila Rojas">
+                    </div>
+                    <div class="form-field">
+                        <label for="checkout-email">Correo electrónico</label>
+                        <input id="checkout-email" name="email" type="email" class="input" required placeholder="camila@correo.cl">
+                    </div>
+                    <div class="form-field">
+                        <label for="checkout-phone">Teléfono de contacto</label>
+                        <input id="checkout-phone" name="phone" type="tel" class="input" required placeholder="+56 9 8765 4321">
+                    </div>
+                    <div class="form-field">
+                        <label for="checkout-comuna">Comuna en Santiago</label>
+                        <select id="checkout-comuna" name="comuna" class="select"></select>
+                    </div>
+                    <div class="form-field">
+                        <label for="checkout-address">Dirección y número / depto</label>
+                        <input id="checkout-address" name="address" type="text" class="input" required placeholder="Av. Providencia 1234, Depto 402">
+                    </div>
+                    <div class="form-field">
+                        <label for="checkout-payment">Medio de pago</label>
+                        <select id="checkout-payment" name="paymentMethod" class="select">
+                            <option value="Webpay Plus (Débito / Crédito)">Webpay Plus (Débito / Crédito)</option>
+                            <option value="Transferencia electrónica">Transferencia electrónica</option>
+                            <option value="Efectivo contra entrega">Efectivo contra entrega</option>
+                        </select>
+                    </div>
+                    <div class="summary-row summary-row--total">
+                        <span>Total a pagar</span>
+                        <span id="checkout-total-label">$0</span>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Confirmar pedido</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <script type="module" src="src/js/main.js"></script>
+    </body>
+</html>
